@@ -53,7 +53,6 @@ Use Perplexity through Composio for secondary research when Google Scholar can't
   - Indent numbered lists (the research questions) 0.5 inch, with the text hanging after the number.
   - Give **References** a 0.5-inch hanging indent: the first line sits at the margin and the following lines are indented.
   - Indent a long quotation (40 words or more) 0.5 inch as a block.
-- **Justify the body text** (aligned to both margins): the Acknowledgements, the Abstract and every paragraph from the Introduction to the Conclusion. Keep the headings and captions centred, and leave the cover, the table of contents lines, the research questions list and the references as they are.
 - Section titles are bold and centred.
 - **Justify the text.** KHU's sample paper uses justified alignment: every full line ends at the right margin, in the Acknowledgements, Abstract and all body paragraphs. Justify every body paragraph, the Acknowledgements and the Abstract the same way. Keep the cover, headings, captions and table of contents centred or as described in their own rules, and keep the References left-aligned with their hanging indent, so the long URLs don't stretch the spacing between words.
   - Standard APA 7 says left-aligned, but the faculty's own sample takes priority.
@@ -211,7 +210,7 @@ Write like a careful student, not like a template.
 - [ ] There are 5 to 6 pie charts (4 to 6 charts in total, with a bar chart for any checkbox question), every survey question is interpreted in a paragraph, and every number comes from the data.
 - [ ] Results that don't match the hypothesis are still reported.
 - [ ] The abstract is 150 to 250 words, and the paper is about 3,000 words from Introduction to Conclusion.
-- [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, justified body text (references left-aligned), separate pages where required, a 0.5-inch first-line indent on every body paragraph from the Introduction to the Conclusion (none on the acknowledgements, abstract, headings or captions), justified body text, one line break after each body paragraph, clickable reference links, and a clickable table of contents.
+- [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, justified body text (references left-aligned), separate pages where required, a 0.5-inch first-line indent on every body paragraph from the Introduction to the Conclusion (none on the acknowledgements, abstract, headings or captions), one line break after each body paragraph, clickable reference links, and a clickable table of contents.
 - [ ] The Methodology is the proposal's text word for word (past tense and small grammar fixes only), with the number of questions and "a total of N respondents were surveyed"; the Data section opens with the same respondent number.
 - [ ] The cover has "Department of English & Modern Languages, North South University", "Khadiza Naznin Huda" (no Ph.D) and the submission date. The title is 10 words or fewer (if the proposal's title is longer, flag it), and it is written exactly as the user wants it.
 - [ ] The acknowledgements match the respondents (e.g. don't thank "undergraduate students" if the survey went to other people).
@@ -254,5 +253,4 @@ Also watch for these signs that the skill needs an improvement:
 - 2026-12-05: Added the indentation rules from the NSU APA 7 guide: a 0.5-inch first-line indent on body paragraphs, the abstract as a block with an indented Keywords line, indented lists, hanging-indent references and block quotations.
 - 2026-12-05: Rules audit: interpret every survey question (KHU's notes), bar charts for checkbox questions within a 4 to 6 chart total (the slides), and a PDF copy only on request.
 - 2026-12-05: Indentation now matches the sample paper: no first-line indent on the Acknowledgements or Abstract, an indented Keywords line, and indented body paragraphs from the Introduction on.
-- 2026-12-05: Body text is justified (Acknowledgements, Abstract and Introduction to Conclusion).
 - 2026-12-05: Added justified alignment for body text, the Acknowledgements and the Abstract, matching KHU's sample paper, with the references left-aligned.
