@@ -45,6 +45,13 @@ Use Perplexity through Composio for secondary research when Google Scholar can't
 
 - Times New Roman 12 pt, double-spaced, 1-inch margins on all sides, A4.
 - **Leave one line break after each body paragraph** (slide rule; about 12 pt of space after, on top of double spacing).
+- **Indentation (NSU APA 7 guide: "first lines of each body paragraph are indented"):**
+  - Indent the **first line of every body paragraph by 0.5 inch**: the Acknowledgements, every paragraph from the Introduction to the Conclusion, and the paragraphs around each chart. Use a real first-line indent, not spaces or tabs.
+  - Don't indent the **Abstract** paragraph (it's a block), but indent the *Keywords:* line by 0.5 inch.
+  - Don't indent headings, the cover, the table of contents lines or the figure captions.
+  - Indent numbered lists (the research questions) 0.5 inch, with the text hanging after the number.
+  - Give **References** a 0.5-inch hanging indent: the first line sits at the margin and the following lines are indented.
+  - Indent a long quotation (40 words or more) 0.5 inch as a block.
 - Section titles are bold and centred.
 - Reference URLs are clickable hyperlinks (blue, underlined), like the slide example.
 - Page number in the upper-right corner of every page.
@@ -199,7 +206,7 @@ Write like a careful student, not like a template.
 - [ ] There are 5 to 6 pie charts, every hypothesis-related question is interpreted, and every number comes from the data.
 - [ ] Results that don't match the hypothesis are still reported.
 - [ ] The abstract is 150 to 250 words, and the paper is about 3,000 words from Introduction to Conclusion.
-- [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, separate pages where required, one line break after each body paragraph, clickable reference links, and a clickable table of contents.
+- [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, separate pages where required, a 0.5-inch first-line indent on every body paragraph (none on the abstract, headings or captions), one line break after each body paragraph, clickable reference links, and a clickable table of contents.
 - [ ] The Methodology is the proposal's text word for word (past tense and small grammar fixes only), with the number of questions and "a total of N respondents were surveyed"; the Data section opens with the same respondent number.
 - [ ] The cover has "Department of English & Modern Languages, North South University", "Khadiza Naznin Huda" (no Ph.D) and the submission date. The title is 10 words or fewer (if the proposal's title is longer, flag it), and it is written exactly as the user wants it.
 - [ ] The acknowledgements match the respondents (e.g. don't thank "undergraduate students" if the survey went to other people).
@@ -239,3 +246,4 @@ Also watch for these signs that the skill needs an improvement:
 - 2026-12-04: Made the skill work for any student in KHU's ENG 105 course, not one person.
 - 2026-12-04: Published on GitHub with credit to the author, Salfi Bhuiyan.
 - 2026-12-05: The cover always uses "Department of English & Modern Languages, North South University" and "Khadiza Naznin Huda" (no Ph.D). The Methodology must be the proposal's text word for word (tense and grammar only) and always state the number of questions and respondents surveyed.
+- 2026-12-05: Added the indentation rules from the NSU APA 7 guide: a 0.5-inch first-line indent on body paragraphs, the abstract as a block with an indented Keywords line, indented lists, hanging-indent references and block quotations.
