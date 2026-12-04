@@ -46,8 +46,9 @@ Use Perplexity through Composio for secondary research when Google Scholar can't
 - Times New Roman 12 pt, double-spaced, 1-inch margins on all sides, A4.
 - **Leave one line break after each body paragraph** (slide rule; about 12 pt of space after, on top of double spacing).
 - **Indentation (NSU APA 7 guide: "first lines of each body paragraph are indented"):**
-  - Indent the **first line of every body paragraph by 0.5 inch**: the Acknowledgements, every paragraph from the Introduction to the Conclusion, and the paragraphs around each chart. Use a real first-line indent, not spaces or tabs.
-  - Don't indent the **Abstract** paragraph (it's a block), but indent the *Keywords:* line by 0.5 inch.
+  - Indent the **first line of every body paragraph by 0.5 inch**: every paragraph from the Introduction to the Conclusion, including the paragraphs around each chart. Use a real first-line indent, not spaces or tabs.
+  - Don't indent the **Acknowledgements** or the **Abstract**. In the sample paper, both are a single block with the first line at the margin.
+  - Indent the *Keywords:* line under the abstract by 0.5 inch, as in the sample.
   - Don't indent headings, the cover, the table of contents lines or the figure captions.
   - Indent numbered lists (the research questions) 0.5 inch, with the text hanging after the number.
   - Give **References** a 0.5-inch hanging indent: the first line sits at the margin and the following lines are indented.
@@ -159,8 +160,9 @@ Copy from the proposal.
 
 ### Data Presentation and Analysis (the largest section)
 - **Open with the common details** from the sample paper: the number of questions, the total responses, the gender split, the age groups and, if asked, the majors or occupations, with a short comment on why the sample looks the way it does.
-- **Interpret the hypothesis-related questions:** cover, in paragraphs, every survey question that relates to the hypothesis. Skip questions that don't relate to it.
+- **Interpret every survey question in paragraphs** (KHU's handwritten notes: "interpret all survey questions"). Discuss the questions linked to the hypothesis in depth, and give each of the rest at least a short paragraph. Don't skip any question.
 - **Include 5 to 6 pie charts** for the most important questions. Introduce each chart with "The Nth question ...", place the chart, then interpret it below with the exact percentages.
+  - For a multiple-answer (checkbox) question, use a bar chart instead, because its percentages don't add up to 100%. Keep the total at 4 to 6 charts (the slides' limit), with at least 5 of them pie charts where the survey allows.
 - **Link each result to the hypothesis:** say whether it supports the hypothesis or not. If it doesn't match, still write it, give a likely reason and, where useful, bring in a secondary source.
 - **End with the open-ended question**, if there is one, summarising the common opinions.
 - **Build the charts** from the real data with matplotlib in Times New Roman, insert them as images with a caption, and check that every percentage in the text matches the chart.
@@ -203,15 +205,15 @@ Write like a careful student, not like a template.
 - [ ] Every in-text citation has a reference entry, and every reference is cited.
 - [ ] APA 7 check: et al. from the first citation for 3+ authors, & only inside parentheses, a page (or para.) number on every direct quotation, sentence-case article titles, italic journal and volume, issue not italic, en-dash page ranges, exact article links (no doi.org links), hanging indent, alphabetical order.
 - [ ] Most secondary sources are Google Scholar–indexed scholarly works, and Google Scholar is named first in the Methodology.
-- [ ] There are 5 to 6 pie charts, every hypothesis-related question is interpreted, and every number comes from the data.
+- [ ] There are 5 to 6 pie charts (4 to 6 charts in total, with a bar chart for any checkbox question), every survey question is interpreted in a paragraph, and every number comes from the data.
 - [ ] Results that don't match the hypothesis are still reported.
 - [ ] The abstract is 150 to 250 words, and the paper is about 3,000 words from Introduction to Conclusion.
-- [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, separate pages where required, a 0.5-inch first-line indent on every body paragraph (none on the abstract, headings or captions), one line break after each body paragraph, clickable reference links, and a clickable table of contents.
+- [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, separate pages where required, a 0.5-inch first-line indent on every body paragraph from the Introduction to the Conclusion (none on the acknowledgements, abstract, headings or captions), one line break after each body paragraph, clickable reference links, and a clickable table of contents.
 - [ ] The Methodology is the proposal's text word for word (past tense and small grammar fixes only), with the number of questions and "a total of N respondents were surveyed"; the Data section opens with the same respondent number.
 - [ ] The cover has "Department of English & Modern Languages, North South University", "Khadiza Naznin Huda" (no Ph.D) and the submission date. The title is 10 words or fewer (if the proposal's title is longer, flag it), and it is written exactly as the user wants it.
 - [ ] The acknowledgements match the respondents (e.g. don't thank "undergraduate students" if the survey went to other people).
 - [ ] Check the paper against KHU's handwritten notes line by line (cover, abstract, keywords, introduction, background, data, findings, references, 3,000 words), and give the user a ✓/✗ table.
-- [ ] Render the .docx to PDF and check every page visually, then send only the .docx.
+- [ ] Render the .docx to PDF and check every page visually. Send the .docx as the file to submit (KHU wants a Word file), and send the PDF too only if the user asks for it.
 - [ ] Leave a gap after numbered lists (e.g. after the last research question) so the next heading doesn't sit right under the list.
 - [ ] Don't start a sentence with a number (APA). Write "Opinions were split: 51.6% said ...", not "51.6% said ...".
 - [ ] Tell the user which sources and quotations to double-check against the originals before submitting.
@@ -247,3 +249,5 @@ Also watch for these signs that the skill needs an improvement:
 - 2026-12-04: Published on GitHub with credit to the author, Salfi Bhuiyan.
 - 2026-12-05: The cover always uses "Department of English & Modern Languages, North South University" and "Khadiza Naznin Huda" (no Ph.D). The Methodology must be the proposal's text word for word (tense and grammar only) and always state the number of questions and respondents surveyed.
 - 2026-12-05: Added the indentation rules from the NSU APA 7 guide: a 0.5-inch first-line indent on body paragraphs, the abstract as a block with an indented Keywords line, indented lists, hanging-indent references and block quotations.
+- 2026-12-05: Rules audit: interpret every survey question (KHU's notes), bar charts for checkbox questions within a 4 to 6 chart total (the slides), and a PDF copy only on request.
+- 2026-12-05: Indentation now matches the sample paper: no first-line indent on the Acknowledgements or Abstract, an indented Keywords line, and indented body paragraphs from the Introduction on.
