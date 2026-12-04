@@ -18,7 +18,7 @@ Ask for anything that is missing, all in one message:
 - **Research proposal (required):** title, research questions, hypothesis and methodology. Copy these three sections from the proposal, editing only the tense if needed.
 - **Survey data (required):** a Google Forms summary, a CSV/Excel export or chart screenshots. Never invent survey numbers or percentages. If there is no data, stop and ask for it.
 - **Secondary sources:** an annotated bibliography if one exists. If not, find real, citable sources with **Google Scholar first**, then Perplexity (see "Researching secondary sources" below), and check every author, year, title, page number and DOI/URL. Never make up a source or a quotation.
-- **Cover details:** the student's name, ID, their **own department** (KHU's rule), their section (from the proposal; KHU's notes mention Section 30, but check), the faculty's full name and whether they hold a PhD, and the **submission (due) date**, not today's date. Ask for any that are missing, and don't guess.
+- **Cover details:** the student's name, ID, their section (from the proposal; KHU's notes mention Section 30, but check) and the **submission (due) date**, not today's date. Ask for any that are missing, and don't guess. The department line is always "Department of English & Modern Languages, North South University", and the faculty line is always "Khadiza Naznin Huda" (no Ph.D), so don't ask about either.
 - **Acknowledgements:** use the text from ma'am's document (below) unless the user gives you a different one.
 
 ### Researching secondary sources (Google Scholar first)
@@ -98,7 +98,7 @@ Apply these to every citation and reference. Never mix in other styles.
 ## Step 3: Sections, in this order
 
 ### Cover (its own page, centred)
-Research title (preferably 10 words or fewer, bold), student name, ID, the department line (the student's own department, e.g. "Department of English & Modern Languages, North South University" as on the slide), ENG 105: Advanced Composition, Section: [the student's section], the faculty's full name (add ", Ph.D" if they hold a PhD, and never use initials), and the date written out as Month Date, Year.
+Research title (preferably 10 words or fewer, bold), student name, ID, "Department of English & Modern Languages, North South University" (the same for every student), ENG 105: Advanced Composition, Section: [the student's section], "Khadiza Naznin Huda" (full name, no Ph.D, never initials), and the date written out as Month Date, Year.
 
 ### Acknowledgements
 Copy ma'am's document. The default text:
@@ -142,9 +142,13 @@ Copy from the proposal: 1 sentence of context, then a numbered list.
 Copy from the proposal.
 
 ### Research Methodology
-Copy the proposal's wording closely (2 to 3 paragraphs covering the primary survey on Google Forms and the secondary databases and keywords). Only change the tense to the past and fix grammar.
+**Copy the proposal's Methodology word for word** (2 to 3 paragraphs covering the primary survey on Google Forms and the secondary databases and keywords). The only changes allowed are:
+  - the tense, changed to the past ("I will survey" → "I surveyed");
+  - small grammar fixes, e.g. "its impact" → "their impact";
+  - the real numbers (see below).
+- Don't add, drop or reword anything else: keep the proposal's topic list, its phrases (e.g. "to reach a representative sample of students", "develop interventions to improve academic outcomes") and its keyword list as they are. If a phrase reads oddly, keep it and point it out to the user instead of rewording it.
 - Keep the topics the proposal said the survey would cover, even if the final questionnaire differs. If it does differ, explain the gap briefly in Data Presentation and Analysis, e.g. "Although these factors were planned in the methodology, the final questionnaire did not ask about ...".
-- Add the real numbers, e.g. "a questionnaire consisting of ten questions" and "a total of 31 respondents were surveyed". Say the number of respondents surveyed in both the Methodology and the opening of the Data section.
+- **Always add the real numbers:** the number of questions ("a questionnaire consisting of ten questions") and the number of respondents ("a total of 33 respondents were surveyed"). Say the number of respondents surveyed in both the Methodology and the opening of the Data section, using the same wording ("were surveyed").
 
 ### Data Presentation and Analysis (the largest section)
 - **Open with the common details** from the sample paper: the number of questions, the total responses, the gender split, the age groups and, if asked, the majors or occupations, with a short comment on why the sample looks the way it does.
@@ -196,7 +200,8 @@ Write like a careful student, not like a template.
 - [ ] Results that don't match the hypothesis are still reported.
 - [ ] The abstract is 150 to 250 words, and the paper is about 3,000 words from Introduction to Conclusion.
 - [ ] Formatting: Times New Roman 12, double-spaced, 1-inch margins, page numbers top right, separate pages where required, one line break after each body paragraph, clickable reference links, and a clickable table of contents.
-- [ ] The cover has the student's own department and the submission date. The title is 10 words or fewer (if the proposal's title is longer, flag it), and it is written exactly as the user wants it.
+- [ ] The Methodology is the proposal's text word for word (past tense and small grammar fixes only), with the number of questions and "a total of N respondents were surveyed"; the Data section opens with the same respondent number.
+- [ ] The cover has "Department of English & Modern Languages, North South University", "Khadiza Naznin Huda" (no Ph.D) and the submission date. The title is 10 words or fewer (if the proposal's title is longer, flag it), and it is written exactly as the user wants it.
 - [ ] The acknowledgements match the respondents (e.g. don't thank "undergraduate students" if the survey went to other people).
 - [ ] Check the paper against KHU's handwritten notes line by line (cover, abstract, keywords, introduction, background, data, findings, references, 3,000 words), and give the user a ✓/✗ table.
 - [ ] Render the .docx to PDF and check every page visually, then send only the .docx.
@@ -233,3 +238,4 @@ Also watch for these signs that the skill needs an improvement:
 - 2026-12-04: The table of contents now matches the sample's layout (with a tab-stop dot leader). Added caption rules (no sample size in captions) and a slice-by-slice chart check against Google Forms, a writing voice section with rules for rewriting sentences an AI checker highlights, a gap after lists, and no sentences starting with a number.
 - 2026-12-04: Made the skill work for any student in KHU's ENG 105 course, not one person.
 - 2026-12-04: Published on GitHub with credit to the author, Salfi Bhuiyan.
+- 2026-12-05: The cover always uses "Department of English & Modern Languages, North South University" and "Khadiza Naznin Huda" (no Ph.D). The Methodology must be the proposal's text word for word (tense and grammar only) and always state the number of questions and respondents surveyed.
