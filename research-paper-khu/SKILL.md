@@ -206,7 +206,7 @@ Write like a careful student, not like a template.
 
 ## Step 6: Improve this skill after every use
 
-This skill is meant to get better each time it is used. After delivering the paper, or any time the user gives feedback on it:
+This skill is meant to get better each time it is used. After delivering a paper, or any time the user gives feedback on one:
 
 1. **Collect what changed.** Note every correction, extra rule or preference the user gave in this session, for example a new instruction from ma'am, a section they asked to be rewritten, a formatting fix, marks or comments from the faculty, or something they said to always or never do.
 2. **Check the type of each item.** Keep only rules that will apply to future papers. Skip one-off details of one paper or one student, such as the topic, numbers, sources, names or cover details.
