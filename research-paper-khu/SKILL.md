@@ -11,6 +11,114 @@ description: "Write any NSU student's ENG 105 research paper (Word file) for KHU
 
 Use this skill for any student's ENG 105 research paper in Khadiza Naznin Huda's (KHU) course at North South University, or any part of one: the user's own paper or a classmate's. Always take the student's details (name, ID, title, section) from their own proposal or from what the user says, never from an earlier paper. The output is a Word (.docx) file, never a PDF. Load the docx skill before building the file.
 
+## KHU's source documents (what every rule comes from)
+
+The rules in this skill come from four documents KHU gave her students. When two of them disagree, follow this order: **KHU's handwritten notes > the instruction slides > the sample paper > the NSU APA 7 guide**, unless a rule below says otherwise.
+
+### 1. KHU's handwritten notes (3 notebook pages, in English and Bangla)
+**Page 1**
+- At the top right: if the faculty is a PhD holder, write "(Ph.D)"; submit a Word file.
+- **Cover on a separate page:** title; name and ID; department; course code and Section 30; the faculty's full name; Month, Date, Year.
+- **Acknowledgement:** copy ma'am's document.
+- **Abstract:** 150 to 250 words, a summary of the whole paper.
+- **Keywords:** the methodology and key points, written on an indented line.
+- **Table of contents.**
+- **Introduction:** at least 290 words, 1 or 2 pages, 3 paragraphs.
+- **Background:** critical analysis with in-text citations, using quotations and paraphrases, in 3 or 4 paragraphs.
+- **Research Question, Hypothesis, Methodology:** copy from the research proposal.
+
+**Page 2**
+- **Data presentation and analysis:** 5 or 6 pie charts, but interpret all the survey questions.
+- **Summary of research findings:** 3 paragraphs on the secondary findings. Check whether the hypothesis matches the primary and the secondary research (এর সাথে মিলছে কিনা দেখতে হবে).
+- **Conclusion.**
+- **References:** on a separate page.
+- **Word limit:** 3,000 words.
+- **Introduction:**
+  - Give the general idea of the topic, using quotation and paraphrase with in-text citations.
+  - Paragraphs 1 and 2 each have one paraphrase.
+  - Paragraph 3 has one quotation; then explain the meaning of that line ("bujhate hobe oi line er meaning").
+  - The last paragraph must say what the research paper is based on: "investigated".
+
+**Page 3 (extra rules)**
+- Give a reference for every in-text citation ("proti in-text er reference").
+- **Background:**
+  - The first line is a paraphrase or quotation with an in-text citation, and the second line is analysis.
+  - Use quotations or paraphrases as you like, but the next line must be analysis.
+- **Data analysis:**
+  - Follow ma'am's document for the common details: number of responses, gender and age.
+  - Write the result even when the survey doesn't match the hypothesis.
+  - Focus on the questions involved with the hypothesis. Page 2's "interpret all questions" still applies, so give every question at least a short paragraph.
+- **Word count:**
+  - The 3,000 words run from the Introduction to the Conclusion.
+  - Count the words from the Introduction to the Findings. If words are left over, write a longer Conclusion to reach the limit.
+
+### 2. Instruction slides ("Research Paper: Organization, Formatting and Others")
+**Organization, in this order:**
+- **Title Page:** the title, name, ID, class and section, and date.
+- **Acknowledgements:** thank specific people who helped you.
+- **Abstract:** one paragraph of 150 to 250 words covering the topic, hypothesis, main findings and whether they confirm the hypothesis.
+  - Write it last.
+  - It must make sense on its own and usually has no citations.
+  - It goes on its own page, after the title page and acknowledgements and before the table of contents.
+- **Table of Contents:** lists every section below, in order.
+- **Introduction:** introduces the topic and why it matters, 1 to 2 pages; it may use some secondary sources.
+- **Background:** the context of the research and how it relates to broader issues, mostly using secondary sources.
+- **Research Questions:** questions about the topic and hypothesis that guide the questionnaire.
+- **Hypothesis:** the assumptions behind the research questions, i.e. the answers you expect.
+- **Research Methodology:** 2 or 3 paragraphs on the methods for both primary and secondary data.
+- **Data Presentation and Analysis:** the biggest part.
+  - Present the primary data and explain in detail what it means, sometimes using secondary research to explain it.
+  - It's one integrated piece of writing with **4 to 6 charts or graphs** of the more important results.
+- **Summary of Research Findings:** at least 3 paragraphs on what you found, how far it agrees with the hypothesis, and why.
+- **Recommendations/Suggestions:** optional, depending on the topic. This skill puts them inside the Conclusion.
+- **Conclusion:** at least half a page or one long paragraph.
+- **References:** correct APA format, listing only sources actually used in the text. This isn't the annotated reference list submitted earlier.
+
+**Formatting slides:**
+- Times New Roman 12, double-spaced, 1-inch margins, page numbers at the top right.
+- A title of preferably 10 words or fewer.
+- Bold, centred section titles.
+- One line break after each body paragraph.
+- "Format tables and figures".
+- A model cover page and model reference list, with clickable blue links.
+
+**Submission:**
+- 3,000 words from the Introduction to the Conclusion. The cover, acknowledgements, abstract, table of contents and references don't count.
+- Upload in **Word format** to the "Research Paper" folder; don't submit a PDF.
+- File name: "Your Name_ID_Research Title_Course Code", e.g. "Arafat Borno_182456787_A Study on Green tea and Its effectiveness on NSU Students".
+- A research presentation and viva follow, with 2 or 3 questions about the research. Remind the student to prepare.
+
+### 3. KHU's sample paper ("A Study on Caffeine and its Impact on Undergraduate Students of Dhaka", 22 pages)
+| Page | Section | What it looks like |
+|---|---|---|
+| 1 | Cover | Centred: title, Student Name, ID, Department of English and Modern Languages, "ENG 105: Advance Composition, Section:02", Teacher's Full Name, Month Date, Year |
+| 2 | Acknowledgements | One justified block with no first-line indent (the text this skill copies) |
+| 3 | Abstract | One justified block with no indent, then an indented "Keywords:" line |
+| 4 | Table of Contents | Bold centred title, a gap, then sections with dot leaders and page numbers. It leaves out Background. |
+| 5 | Introduction | 4 paragraphs with indented first lines, using paraphrases and a quotation with its page number |
+| 6–8 | Background | Starts on the same page the Introduction ends. Long paragraphs alternate sources with analysis. |
+| 8–9 | Research Questions | One context sentence, then "My research will address the following research questions:" and a numbered list |
+| 9 | Hypothesis | "I hypothesize that ..." |
+| 10 | Research Methodology | Primary survey and secondary databases |
+| 11–15 | Data Presentation and Analysis | Google Forms chart screenshots with no captions, each introduced with "The first key question ..." |
+| 16–17 | Summary of Research Findings | Each part of the hypothesis checked against primary and secondary research |
+| 18–19 | Conclusion | **One long paragraph**, from "This study aimed to explore ..." to further research |
+| 20–22 | References | APA 7, alphabetical, hanging indent, blue clickable links, left-aligned |
+
+- **Throughout:**
+  - Times New Roman 12, double-spaced, **justified** text, page numbers at the top right, bold centred section titles.
+  - Only the cover, Acknowledgements, Abstract, table of contents and References start on new pages. **The body sections run on one after another**, with no page break between them.
+- **Where the sample differs from KHU's notes:** its Introduction has 4 paragraphs (the notes say 3, so use 3), and its table of contents leaves out Background (include Background when the paper has it).
+
+### 4. NSU APA 7 Style Guide
+This is the source of every citation and reference rule in "APA 7th edition rules" below.
+- Bold, centred titles.
+- Indent the first line of each body paragraph.
+- Double-space everything.
+- Use first person ("I") in student papers.
+- Give references a 0.5-inch hanging indent.
+- Set quotations of 40 words or more as a 0.5-inch block.
+
 ## Step 1: Gather inputs before writing
 
 Ask for anything that is missing, all in one message:
@@ -58,7 +166,7 @@ Use Perplexity through Composio for secondary research when Google Scholar can't
   - Standard APA 7 says left-aligned, but the faculty's own sample takes priority.
 - Reference URLs are clickable hyperlinks (blue, underlined), like the slide example.
 - Page number in the upper-right corner of every page.
-- The cover, acknowledgements, abstract, table of contents and references each start on their own page.
+- The cover, acknowledgements, abstract, table of contents and references each start on their own page. From the Introduction to the Conclusion, the sections run on one after another with no page breaks, as in the sample.
 - File name: `Name_ID_Research Title_Course Code.docx`, for example `Arafat Borno_182456787_A Study on Green Tea_ENG105.docx` (the slide's example), using the student's own name, ID and title.
 - All in-text citations and every reference follow **APA 7th edition**, as set out in "APA 7th edition rules" below.
 
@@ -178,6 +286,8 @@ Copy from the proposal.
 - Include both the primary results and the secondary sources.
 
 ### Conclusion
+**Write it as one long paragraph**, like the sample, and make it at least half a page (the slides' minimum). Begin with "This study aimed to ...".
+
 At least half a page or one long paragraph. Restate the aim, the overall verdict on the hypothesis, the key findings, recommendations or awareness points, and further research. This is the section to lengthen when the paper is short of 3,000 words.
 
 ### References (its own page)
@@ -250,7 +360,8 @@ Also watch for these signs that the skill needs an improvement:
 - 2026-12-04: Made the skill work for any student in KHU's ENG 105 course, not one person.
 - 2026-12-04: Published on GitHub with credit to the author, Salfi Bhuiyan.
 - 2026-12-05: The cover always uses "Department of English & Modern Languages, North South University" and "Khadiza Naznin Huda" (no Ph.D). The Methodology must be the proposal's text word for word (tense and grammar only) and always state the number of questions and respondents surveyed.
-- 2026-12-05: Added the indentation rules from the NSU APA 7 guide: a 0.5-inch first-line indent on body paragraphs, the abstract as a block with an indented Keywords line, indented lists, hanging-indent references and block quotations.
 - 2026-12-05: Rules audit: interpret every survey question (KHU's notes), bar charts for checkbox questions within a 4 to 6 chart total (the slides), and a PDF copy only on request.
+- 2026-12-05: Added the indentation rules from the NSU APA 7 guide: a 0.5-inch first-line indent on body paragraphs, the abstract as a block with an indented Keywords line, indented lists, hanging-indent references and block quotations.
 - 2026-12-05: Indentation now matches the sample paper: no first-line indent on the Acknowledgements or Abstract, an indented Keywords line, and indented body paragraphs from the Introduction on.
 - 2026-12-05: Added justified alignment for body text, the Acknowledgements and the Abstract, matching KHU's sample paper, with the references left-aligned.
+- 2026-12-05: Added a "KHU's source documents" section recording what each document says: KHU's handwritten notes (3 pages), the instruction slides, the sample paper page by page, and the NSU APA 7 guide, plus an order of priority when they disagree. The Conclusion is now one long paragraph, and the body sections run on without page breaks, as in the sample.
